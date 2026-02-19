@@ -1,0 +1,121 @@
+<div class="container">
+    <h1>🔷 Property Binding Examples</h1>
+    <p class="subtitle">Data flows from component to template</p>
+    
+    
+    <div class="section">
+        <h2>1. Text Content Binding</h2>
+        <div class="example-box">
+            <h3 [textContent]="appTitle"></h3>
+            <p>Bound value: <code>"{{ appTitle }}"</code></p>
+        </div>
+    </div>
+    
+    
+    <div class="section">
+        <h2>2. Image Source Binding</h2>
+        <div class="example-box">
+            <img [src]="userImageUrl" alt="User Avatar" class="avatar">
+            <p>Image source: <code>{{ userImageUrl }}</code></p>
+        </div>
+    </div>
+    
+ 
+    <div class="section">
+        <h2>3. CSS Class Binding</h2>
+        <div class="example-box">
+            <div [class.highlighted]="isHighlighted" class="dynamic-box">
+                This box has dynamic highlighting
+            </div>
+            <div class="control-group">
+                <p>Highlight status: <strong>{{ isHighlighted ? 'ON' : 'OFF' }}</strong></p>
+                <button (click)="isHighlighted = !isHighlighted">
+                    Toggle Highlight Class
+                </button>
+            </div>
+        </div>
+    </div>
+    
+
+    <div class="section">
+        <h2>4. Style Binding</h2>
+        <div class="example-box">
+            <div [style.background-color]="backgroundColor" 
+                 [style.padding.px]="20"
+                 [style.border-radius.px]="8"
+                 [style.color]="backgroundColor === 'lightblue' ? 'black' : 'white'"
+                 class="style-demo">
+                Dynamic background color: {{ backgroundColor }}
+            </div>
+            <div class="control-group">
+                <p>Change background color:</p>
+                <button (click)="backgroundColor = 'lightblue'">Light Blue</button>
+                <button (click)="backgroundColor = 'lightgreen'">Light Green</button>
+                <button (click)="backgroundColor = 'lightcoral'">Light Coral</button>
+            </div>
+        </div>
+    </div>
+    
+   
+    <div class="section">
+        <h2>5. Input Value Binding</h2>
+        <div class="example-box">
+            <label>Name:</label>
+            <input type="text" [value]="userName" [disabled]="buttonDisabled" class="text-input">
+            <p>Current value: <strong>{{ userName }}</strong></p>
+            <div class="control-group">
+                <button (click)="userName = 'Jane Smith'">Set to Jane</button>
+                <button (click)="userName = 'Bob Johnson'">Set to Bob</button>
+                <button (click)="buttonDisabled = !buttonDisabled">
+                    {{ buttonDisabled ? 'Enable' : 'Disable' }} Input
+                </button>
+            </div>
+        </div>
+    </div>
+    
+   
+    <div class="section">
+        <h2>6. Date Display (Interpolation)</h2>
+        <div class="example-box">
+            <p>Current Date: <strong>{{ currentDate | date:'fullDate' }}</strong></p>
+            <p>Current Time: <strong>{{ currentDate | date:'mediumTime' }}</strong></p>
+        </div>
+    </div>
+    
+  
+    <div class="section">
+        <h2>7. Attribute Binding</h2>
+        <div class="example-box">
+            <table border="1" style="width:100%; border-collapse: collapse;">
+                <tr>
+                    <td [attr.colspan]="colSpanValue" style="padding: 10px; text-align: center;">
+                        This cell spans {{ colSpanValue }} columns
+                    </td>
+                </tr>
+            </table>
+            <div class="control-group">
+                <button (click)="colSpanValue = 1">Colspan = 1</button>
+                <button (click)="colSpanValue = 2">Colspan = 2</button>
+                <button (click)="colSpanValue = 3">Colspan = 3</button>
+            </div>
+        </div>
+    </div>
+    
+
+    <div class="section">
+        <h2>8. Multiple Class Bindings</h2>
+        <div class="example-box">
+            <div [class.active]="userStatus === 'Active'" 
+                 [class.inactive]="userStatus === 'Inactive'"
+                 [class.pending]="userStatus === 'Pending'"
+                 class="status-box">
+                User Status: {{ userStatus }}
+            </div>
+            <div class="control-group">
+                <button (click)="userStatus = 'Active'">Set Active</button>
+                <button (click)="userStatus = 'Inactive'">Set Inactive</button>
+                <button (click)="userStatus = 'Pending'">Set Pending</button>
+            </div>
+        </div>
+    </div>
+</div>

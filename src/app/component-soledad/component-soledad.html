@@ -1,0 +1,39 @@
+<div class="main-container">
+ 
+    <div style="background-color: yellow; padding: 20px; text-align: center;">
+        <h2>🔴 TEST: If you can see this, Angular is working!</h2>
+    </div>
+
+    <header>
+        <h1>🏗️ {{ title }}</h1>
+        <p class="student-info">Student: {{ studentName }} | Year: {{ currentYear }}</p>
+        <p class="lab-info">Laboratory Exercise: Property Binding vs Event Binding</p>
+    </header>
+
+    <main>
+        <div class="component-wrapper property-binding">
+            <div class="component-header">
+                <h2>📊 Property Binding Demo</h2>
+                <span class="badge">Component → Template</span>
+            </div>
+            <app-home></app-home>
+        </div>
+
+        <div class="component-divider">
+            <span>⬇️ Data flows one way ⬇️</span>
+        </div>
+
+        <div class="component-wrapper event-binding">
+            <div class="component-header">
+                <h2>🎯 Event Binding Demo</h2>
+                <span class="badge">Template → Component</span>
+            </div>
+            <app-user-interaction></app-user-interaction>
+        </div>
+    </main>
+
+    <footer>
+        <p>📘 Angular Property & Event Binding Laboratory Exercise</p>
+        <p>🔍 Check browser console (F12) to see event logs</p>
+    </footer>
+</div>

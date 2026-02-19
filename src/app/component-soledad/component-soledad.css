@@ -1,0 +1,157 @@
+.main-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+.student-info {
+    font-size: 1.2em;
+    margin: 10px 0;
+    opacity: 0.9;
+}
+
+.lab-info {
+    font-size: 1.1em;
+    margin: 5px 0;
+    font-style: italic;
+    opacity: 0.8;
+}
+
+.component-wrapper {
+    margin: 30px 0;
+    padding: 20px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.component-wrapper:hover {
+    transform: translateY(-5px);
+}
+
+.property-binding {
+    background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+    border-left: 5px solid #3498db;
+}
+
+.event-binding {
+    background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+    border-left: 5px solid #e74c3c;
+}
+
+.component-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ddd;
+}
+
+.component-header h2 {
+    margin: 0;
+    color: #2c3e50;
+}
+
+.badge {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+.property-binding .badge {
+    background-color: #3498db;
+    color: white;
+}
+
+.event-binding .badge {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.component-divider {
+    text-align: center;
+    margin: 20px 0;
+    position: relative;
+}
+
+.component-divider::before,
+.component-divider::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 45%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #999, transparent);
+}
+
+.component-divider::before {
+    left: 0;
+}
+
+.component-divider::after {
+    right: 0;
+}
+
+.component-divider span {
+    background: white;
+    padding: 0 10px;
+    color: #666;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    background-color: #2c3e50;
+    color: white;
+    border-radius: 10px;
+}
+
+footer p {
+    margin: 5px 0;
+    opacity: 0.9;
+}
+
+footer p:last-child {
+    font-size: 0.9em;
+    opacity: 0.7;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main-container {
+        padding: 10px;
+    }
+    
+    header h1 {
+        font-size: 1.8em;
+    }
+    
+    .component-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .component-divider::before,
+    .component-divider::after {
+        width: 40%;
+    }
+}
